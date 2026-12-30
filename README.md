@@ -5,16 +5,6 @@ Passport Sahayak is a student-developed AI-powered chatbot designed to help peop
 The system uses Retrieval-Augmented Generation (RAG) to retrieve relevant information from its knowledge base and generate context-based responses.
 Technologies Used
 
-Technology                                                 Purpose
-
-Python                                                    Core programming language
-Streamlit                                                 Web application interface
-FAISS                                                     Vector similarity search
-Sentence Transformers                                     Multilingual text embeddings
-Multilingual E5 Small                                     Embedding model
-Groq API                                                  AI response generation
-BeautifulSoup                                             Web content extraction
-Python-dotenv                                             Environment variable management
 
 Developer
 
