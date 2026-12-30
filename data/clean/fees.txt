@@ -1,0 +1,8 @@
+The revenue for obtaining a passport vary based on the type of passport, age group, and the speed of service. The current applicable passport revenue are generally as follows:
+Passport Revenue (Department of Passports)
+No. | Type | Pages | Fee | Pages | Fee
+1 | New / Renewal | 34 pages | NPR 12,000 | 66 pages | NPR 20,000
+2 | New / Renewal (For minors under 10 years of age) | 34 pages | NPR 9,500 | 66 pages | NPR 14,500
+3 | Lost or Torn Pages, Damaged, or Otherwise Unusable Passport | 34 pages | NPR 17,000 | 66 pages | NPR 25,000
+4 | Lost/Damaged (For minors under 10 years of age) | 34 pages | NPR 14,500 | 66 pages | NPR 19,500
+5 | Official Error | 34 pages | Free of Cost | 66 pages | Free of Cost
