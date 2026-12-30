@@ -1,0 +1,7 @@
+id,question,expected_answer,source_file
+1,What documents do I need for a passport?,"Application form with barcode and QR code, original citizenship or minor ID, current or old passport if any, National ID or number, payment voucher",documents.txt
+2,Urgent passport kati din ma aauchha?,Typically within 2 working days after enrollment,service_types.txt
+3,साधारण राहदानी कति दिनमा आउँछ?,सामान्यतया १० देखि ३० दिनमा,service_types.txt
+4,10 barsa muni ko bachha ko 34 page urgent passport fee kati ho?,NPR 9500,fees.txt
+5,What is the urgent fee for a lost passport with 34 pages?,NPR 17000,fees.txt
+6,राहदानी हराएमा पुलिस रिपोर्ट कहाँ गर्ने?,NOT_IN_SOURCES,none
